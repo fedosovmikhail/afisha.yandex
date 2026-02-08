@@ -1,0 +1,43 @@
+# Игнорирование временных файлов Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+
+# Игнорирование файлов IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Игнорирование файлов Jupyter
+*.ipynb_checkpoints
+.ipynb_checkpoints/
+
+# Игнорирование виртуального окружения
+venv/
+.venv/
+env/
+ENV/
+
+# Игнорирование файлов данных
+data/raw/
+data/temp/
+data/processed/
+
+# Игнорирование логов и кэша
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Игнорирование чувствительных данных
+.env
+.env.*
+!example.env
+
+# Игнорирование артефактов сборки
+dist/
+build/
+*.egg-info/
